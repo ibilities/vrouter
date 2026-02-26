@@ -13,7 +13,6 @@ dependencies:
     sdk: flutter
   url_strategy: ^0.3.0
   url_launcher: ^6.3.1
-  move_to_background: ^1.0.2
 
 dev_dependencies:
   flutter_test:
